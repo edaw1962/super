@@ -693,7 +693,7 @@
       }).catch(function () {
         job.tries += 1;
         flushing = false;
-        if (job.tries < 3) {
+        if (job.tries < 2) {
           setTimeout(flush, 500 * job.tries);
           return;
         }
